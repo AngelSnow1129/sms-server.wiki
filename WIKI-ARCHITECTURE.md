@@ -1,5 +1,5 @@
 > ⚙️ **本页由仓库自动同步生成，请勿在 Wiki 直接编辑。**
-> 修改请提 PR 到 [`AngelSnow1129/WebHookServer/docs/WIKI-ARCHITECTURE.md`](https://github.com/AngelSnow1129/WebHookServer/blob/main/docs/WIKI-ARCHITECTURE.md)，合并后由 `scripts/sync-wiki.sh` 覆盖本页。
+> 修改请提 PR 到 [`AngelSnow1129/sms-server/docs/WIKI-ARCHITECTURE.md`](https://github.com/AngelSnow1129/sms-server/blob/main/docs/WIKI-ARCHITECTURE.md)，合并后由 `scripts/sync-wiki.sh` 覆盖本页。
 
 # 知识库（Wiki）架构设计
 

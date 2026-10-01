@@ -1,11 +1,11 @@
 > ⚙️ **本页由仓库自动同步生成，请勿在 Wiki 直接编辑。**
-> 修改请提 PR 到 [`AngelSnow1129/WebHookServer/docs/HANDOVER.md`](https://github.com/AngelSnow1129/WebHookServer/blob/main/docs/HANDOVER.md)，合并后由 `scripts/sync-wiki.sh` 覆盖本页。
+> 修改请提 PR 到 [`AngelSnow1129/sms-server/docs/HANDOVER.md`](https://github.com/AngelSnow1129/sms-server/blob/main/docs/HANDOVER.md)，合并后由 `scripts/sync-wiki.sh` 覆盖本页。
 
 # SMSServer 交接文档
 
 本文面向接手本仓库的人：说明项目现在做到哪一步、为什么是这样设计的、改代码前必须遵守的约束，以及接下来该做什么。
 
-面向使用者的操作说明见 [README.md](https://github.com/AngelSnow1129/WebHookServer/blob/main/README.md)（自托管）与 [cloudflare/README.md](https://github.com/AngelSnow1129/WebHookServer/blob/main/cloudflare/README.md)（Workers 版），本文只讲**维护视角**。
+面向使用者的操作说明见 [README.md](https://github.com/AngelSnow1129/sms-server/blob/main/README.md)（自托管）与 [cloudflare/README.md](https://github.com/AngelSnow1129/sms-server/blob/main/cloudflare/README.md)（Workers 版），本文只讲**维护视角**。
 
 ## 1. 项目是什么
 

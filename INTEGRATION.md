@@ -1,5 +1,5 @@
 > ⚙️ **本页由仓库自动同步生成，请勿在 Wiki 直接编辑。**
-> 修改请提 PR 到 [`AngelSnow1129/WebHookServer/docs/INTEGRATION.md`](https://github.com/AngelSnow1129/WebHookServer/blob/main/docs/INTEGRATION.md)，合并后由 `scripts/sync-wiki.sh` 覆盖本页。
+> 修改请提 PR 到 [`AngelSnow1129/sms-server/docs/INTEGRATION.md`](https://github.com/AngelSnow1129/sms-server/blob/main/docs/INTEGRATION.md)，合并后由 `scripts/sync-wiki.sh` 覆盖本页。
 
 # Webhook 对接指南
 
@@ -12,7 +12,7 @@
 > | **Cloudflare Workers** | **一个 `TOKEN`** | `TOKEN` | 直接发 `TOKEN`（无需计算） |
 > | **自托管 / Docker** | 两个：`WEBHOOK_SECRET`、`HMAC_SECRET` | `WEBHOOK_SECRET` | `HMAC-SHA256(收件人号码, HMAC_SECRET)` |
 >
-> 部署与配置全集见 [README](https://github.com/AngelSnow1129/WebHookServer/blob/main/README.md)（自托管）与 [cloudflare/README](https://github.com/AngelSnow1129/WebHookServer/blob/main/cloudflare/README.md)。本文只讲对接。
+> 部署与配置全集见 [README](https://github.com/AngelSnow1129/sms-server/blob/main/README.md)（自托管）与 [cloudflare/README](https://github.com/AngelSnow1129/sms-server/blob/main/cloudflare/README.md)。本文只讲对接。
 
 ## 1. 角色与数据流
 

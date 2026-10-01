@@ -1,5 +1,5 @@
 > ⚙️ **本页由仓库自动同步生成，请勿在 Wiki 直接编辑。**
-> 修改请提 PR 到 [`AngelSnow1129/WebHookServer/docs/README.md`](https://github.com/AngelSnow1129/WebHookServer/blob/main/docs/README.md)，合并后由 `scripts/sync-wiki.sh` 覆盖本页。
+> 修改请提 PR 到 [`AngelSnow1129/sms-server/docs/README.md`](https://github.com/AngelSnow1129/sms-server/blob/main/docs/README.md)，合并后由 `scripts/sync-wiki.sh` 覆盖本页。
 
 # 文档索引
 
@@ -22,7 +22,7 @@
 
 | 入口 | 用途 |
 |---|---|
-| 根 [README.md](https://github.com/AngelSnow1129/WebHookServer/blob/main/README.md) | 部署速查与使用入口 |
-| [`pages/`](https://github.com/AngelSnow1129/WebHookServer/blob/main/pages/README.md) | 使用者文档站：接口文档、token 计算、SmsForwarder 教程 |
+| 根 [README.md](https://github.com/AngelSnow1129/sms-server/blob/main/README.md) | 部署速查与使用入口 |
+| [`pages/`](https://github.com/AngelSnow1129/sms-server/blob/main/pages/README.md) | 使用者文档站：接口文档、token 计算、SmsForwarder 教程 |
 | [INTEGRATION.md](INTEGRATION) | 来源方/取码方完整对接流程与 token 计算示例 |
-| [CLAUDE.md](https://github.com/AngelSnow1129/WebHookServer/blob/main/CLAUDE.md) | AI 协作约定与「改动前必须知道的硬约束」浓缩入口 |
+| [CLAUDE.md](https://github.com/AngelSnow1129/sms-server/blob/main/CLAUDE.md) | AI 协作约定与「改动前必须知道的硬约束」浓缩入口 |
